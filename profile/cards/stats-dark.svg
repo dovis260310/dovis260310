@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="630" height="340" viewBox="0 0 630 340" role="img" aria-labelledby="card-title card-desc">
   <title id="card-title">DOVIS GitHub Statistics</title>
-  <desc id="card-desc">GitHub metrics for dovis260310: Commits: 142, PRs: 12, Issues: 8, Stars: 19, Repos: 9.</desc>
+  <desc id="card-desc">GitHub metrics for dovis260310: Commits: 23, PRs: 1, Issues: 0, Stars: 0, Repos: 9.</desc>
   <style>@font-face {
   font-family: 'JetBrains Mono';
   font-style: normal;
@@ -58,11 +58,7 @@ svg {
   }
 }</style>
   <rect x="0.5" y="0.5" width="629" height="339" rx="14" fill="#0D1728" stroke="#213654" stroke-width="1"/>
-  <g transform="translate(392, 18)">
-        <rect x="0" y="0" width="214" height="22" rx="5" fill="#15253F" stroke="#213654" stroke-width="1"/>
-        <circle cx="12" cy="11" r="3.5" fill="#388BFD"/>
-        <text x="22" y="15" font-size="10.5" font-weight="700" fill="#8B949E">SAMPLE PREVIEW DATA</text>
-      </g>
+  
   
   
   <g transform="translate(28, 34)">
@@ -75,7 +71,7 @@ svg {
   
       <g>
         <rect x="36" y="68" width="97" height="244" rx="9" fill="#111E33" stroke="#213654" stroke-width="1"/>
-        <text x="84.5" y="94" text-anchor="middle" font-size="16" font-weight="700" fill="#E6EDF3">142</text>
+        <text x="84.5" y="94" text-anchor="middle" font-size="16" font-weight="700" fill="#E6EDF3">23</text>
         <rect class="px" style="--d:0.00s" x="48" y="243" width="73" height="11" rx="3" fill="#16365C"/>
         <rect class="px" style="--d:0.04s" x="48" y="228" width="73" height="11" rx="3" fill="#16365C"/>
         <rect class="px" style="--d:0.08s" x="48" y="213" width="73" height="11" rx="3" fill="#16365C"/>
@@ -91,12 +87,12 @@ svg {
 
       <g>
         <rect x="151" y="68" width="97" height="244" rx="9" fill="#111E33" stroke="#213654" stroke-width="1"/>
-        <text x="199.5" y="94" text-anchor="middle" font-size="16" font-weight="700" fill="#E6EDF3">12</text>
+        <text x="199.5" y="94" text-anchor="middle" font-size="16" font-weight="700" fill="#E6EDF3">1</text>
         <rect class="px" style="--d:0.10s" x="163" y="243" width="73" height="11" rx="3" fill="#16365C"/>
         <rect class="px" style="--d:0.14s" x="163" y="228" width="73" height="11" rx="3" fill="#16365C"/>
-        <rect class="px" style="--d:0.18s" x="163" y="213" width="73" height="11" rx="3" fill="#16365C"/>
-        <rect class="px" style="--d:0.22s" x="163" y="198" width="73" height="11" rx="3" fill="#205CA0"/>
-        <rect class="px" style="--d:0.26s" x="163" y="183" width="73" height="11" rx="3" fill="#205CA0"/>
+        <rect x="163" y="213" width="73" height="11" rx="3" fill="#161B22" opacity="0.65"/>
+        <rect x="163" y="198" width="73" height="11" rx="3" fill="#161B22" opacity="0.65"/>
+        <rect x="163" y="183" width="73" height="11" rx="3" fill="#161B22" opacity="0.65"/>
         <rect x="163" y="168" width="73" height="11" rx="3" fill="#161B22" opacity="0.65"/>
         <rect x="163" y="153" width="73" height="11" rx="3" fill="#161B22" opacity="0.65"/>
         <rect x="163" y="138" width="73" height="11" rx="3" fill="#161B22" opacity="0.65"/>
@@ -107,11 +103,11 @@ svg {
 
       <g>
         <rect x="266" y="68" width="97" height="244" rx="9" fill="#111E33" stroke="#213654" stroke-width="1"/>
-        <text x="314.5" y="94" text-anchor="middle" font-size="16" font-weight="700" fill="#E6EDF3">8</text>
-        <rect class="px" style="--d:0.20s" x="278" y="243" width="73" height="11" rx="3" fill="#16365C"/>
-        <rect class="px" style="--d:0.24s" x="278" y="228" width="73" height="11" rx="3" fill="#16365C"/>
-        <rect class="px" style="--d:0.28s" x="278" y="213" width="73" height="11" rx="3" fill="#16365C"/>
-        <rect class="px" style="--d:0.32s" x="278" y="198" width="73" height="11" rx="3" fill="#205CA0"/>
+        <text x="314.5" y="94" text-anchor="middle" font-size="16" font-weight="700" fill="#E6EDF3">0</text>
+        <rect x="278" y="243" width="73" height="11" rx="3" fill="#161B22" opacity="0.65"/>
+        <rect x="278" y="228" width="73" height="11" rx="3" fill="#161B22" opacity="0.65"/>
+        <rect x="278" y="213" width="73" height="11" rx="3" fill="#161B22" opacity="0.65"/>
+        <rect x="278" y="198" width="73" height="11" rx="3" fill="#161B22" opacity="0.65"/>
         <rect x="278" y="183" width="73" height="11" rx="3" fill="#161B22" opacity="0.65"/>
         <rect x="278" y="168" width="73" height="11" rx="3" fill="#161B22" opacity="0.65"/>
         <rect x="278" y="153" width="73" height="11" rx="3" fill="#161B22" opacity="0.65"/>
@@ -123,13 +119,13 @@ svg {
 
       <g>
         <rect x="381" y="68" width="97" height="244" rx="9" fill="#111E33" stroke="#213654" stroke-width="1"/>
-        <text x="429.5" y="94" text-anchor="middle" font-size="16" font-weight="700" fill="#E6EDF3">19</text>
-        <rect class="px" style="--d:0.30s" x="393" y="243" width="73" height="11" rx="3" fill="#16365C"/>
-        <rect class="px" style="--d:0.34s" x="393" y="228" width="73" height="11" rx="3" fill="#16365C"/>
-        <rect class="px" style="--d:0.38s" x="393" y="213" width="73" height="11" rx="3" fill="#16365C"/>
-        <rect class="px" style="--d:0.42s" x="393" y="198" width="73" height="11" rx="3" fill="#205CA0"/>
-        <rect class="px" style="--d:0.46s" x="393" y="183" width="73" height="11" rx="3" fill="#205CA0"/>
-        <rect class="px" style="--d:0.50s" x="393" y="168" width="73" height="11" rx="3" fill="#388BFD"/>
+        <text x="429.5" y="94" text-anchor="middle" font-size="16" font-weight="700" fill="#E6EDF3">0</text>
+        <rect x="393" y="243" width="73" height="11" rx="3" fill="#161B22" opacity="0.65"/>
+        <rect x="393" y="228" width="73" height="11" rx="3" fill="#161B22" opacity="0.65"/>
+        <rect x="393" y="213" width="73" height="11" rx="3" fill="#161B22" opacity="0.65"/>
+        <rect x="393" y="198" width="73" height="11" rx="3" fill="#161B22" opacity="0.65"/>
+        <rect x="393" y="183" width="73" height="11" rx="3" fill="#161B22" opacity="0.65"/>
+        <rect x="393" y="168" width="73" height="11" rx="3" fill="#161B22" opacity="0.65"/>
         <rect x="393" y="153" width="73" height="11" rx="3" fill="#161B22" opacity="0.65"/>
         <rect x="393" y="138" width="73" height="11" rx="3" fill="#161B22" opacity="0.65"/>
         <rect x="393" y="123" width="73" height="11" rx="3" fill="#161B22" opacity="0.65"/>
@@ -145,8 +141,8 @@ svg {
         <rect class="px" style="--d:0.48s" x="508" y="213" width="73" height="11" rx="3" fill="#16365C"/>
         <rect class="px" style="--d:0.52s" x="508" y="198" width="73" height="11" rx="3" fill="#205CA0"/>
         <rect class="px" style="--d:0.56s" x="508" y="183" width="73" height="11" rx="3" fill="#205CA0"/>
-        <rect x="508" y="168" width="73" height="11" rx="3" fill="#161B22" opacity="0.65"/>
-        <rect x="508" y="153" width="73" height="11" rx="3" fill="#161B22" opacity="0.65"/>
+        <rect class="px" style="--d:0.60s" x="508" y="168" width="73" height="11" rx="3" fill="#388BFD"/>
+        <rect class="px" style="--d:0.64s" x="508" y="153" width="73" height="11" rx="3" fill="#388BFD"/>
         <rect x="508" y="138" width="73" height="11" rx="3" fill="#161B22" opacity="0.65"/>
         <rect x="508" y="123" width="73" height="11" rx="3" fill="#161B22" opacity="0.65"/>
         <rect x="508" y="108" width="73" height="11" rx="3" fill="#161B22" opacity="0.65"/>
