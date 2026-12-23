@@ -1,0 +1,65 @@
+name: Update Profile Cards
+
+on:
+  schedule:
+    - cron: '15 2 * * *'
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - 'profile/**'
+      - '!profile/cards/**'
+      - '!profile/data/**'
+      - 'package.json'
+      - 'package-lock.json'
+      - '.github/workflows/profile-cards.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: profile-cards-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  update-cards:
+    name: Fetch GitHub Stats & Render SVG Cards
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install exact dependencies
+        run: npm ci
+
+      - name: Fetch live public GitHub GraphQL data
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node profile/fetch.mjs --strict
+
+      - name: Render light/dark SVG cards and README.md
+        run: node profile/render.mjs
+
+      - name: Validate generated SVGs and links
+        run: node profile/validate.mjs
+
+      - name: Commit updated SVG cards if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md profile/cards/*.svg
+          if git diff --staged --quiet; then
+            echo "No visual or metric changes in generated profile cards."
+          else
+            git commit -m "chore(profile): update animated GitHub profile cards [skip ci]"
+            git push
+          fi

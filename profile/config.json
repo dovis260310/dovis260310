@@ -1,0 +1,96 @@
+{
+  "username": "dovis260310",
+  "displayName": "DOVIS",
+  "role": "Aspiring AI Researcher & Developer",
+  "bio": "Exploring Artificial Intelligence, Machine Learning and building AI-powered applications.",
+  "avatarPath": "profile/avatar.jpg",
+  "avatarCrop": {
+    "x": 0.05,
+    "y": 0.25,
+    "size": 0.48
+  },
+  "about": [
+    {
+      "branch": "main",
+      "tag": "HEAD -> main",
+      "title": "Aspiring AI Researcher & Developer",
+      "detail": "Exploring Artificial Intelligence, Machine Learning and building AI-powered applications."
+    },
+    {
+      "branch": "feat/research",
+      "tag": "focus/ai-ml",
+      "title": "Artificial Intelligence & Machine Learning",
+      "detail": "Studying foundational ML models, intelligent workflows, and practical AI experimentation."
+    },
+    {
+      "branch": "feat/apps",
+      "tag": "focus/builders",
+      "title": "Building AI-Powered Applications",
+      "detail": "Developing clean, developer-friendly tools with Python, Git, GitHub, and VS Code."
+    }
+  ],
+  "stack": [
+    { "name": "Python", "slug": "python", "category": "Language" },
+    { "name": "Git", "slug": "git", "category": "Version Control" },
+    { "name": "GitHub", "slug": "github", "category": "Platform" },
+    { "name": "VS Code", "slug": "visualstudiocode", "category": "Editor" }
+  ],
+  "projects": [
+    {
+      "name": "DataMate",
+      "repo": "",
+      "url": "",
+      "description": "Configurable AI & data workflow project. Set 'repo' or 'url' in profile/config.json when published.",
+      "tags": ["AI Application", "Python"]
+    },
+    {
+      "name": "MailCraft AI",
+      "repo": "",
+      "url": "",
+      "description": "Configurable AI-assisted email & communication project. Set 'repo' or 'url' in profile/config.json when published.",
+      "tags": ["AI Application", "Python"]
+    },
+    {
+      "name": "NoteDQuiz",
+      "repo": "",
+      "url": "",
+      "description": "Configurable AI study notes & quiz generation project. Set 'repo' or 'url' in profile/config.json when published.",
+      "tags": ["AI Application", "Python"]
+    }
+  ],
+  "socials": {
+    "github": "https://github.com/dovis260310",
+    "website": "",
+    "linkedin": "",
+    "email": "",
+    "x": ""
+  },
+  "themes": {
+    "dark": {
+      "mode": "dark",
+      "background": "#0D1728",
+      "surface": "#111E33",
+      "surfaceAlt": "#15253F",
+      "border": "#213654",
+      "text": "#E6EDF3",
+      "secondaryText": "#8B949E",
+      "accent": "#388BFD",
+      "accentBright": "#79C0FF",
+      "pixels": ["#161B22", "#16365C", "#205CA0", "#388BFD", "#79C0FF"],
+      "avatarShades": ["#0F1A2C", "#162944", "#1B3B63", "#22538A", "#2C6FBF", "#4A95F2", "#9CCEFF"]
+    },
+    "light": {
+      "mode": "light",
+      "background": "#F0F6FF",
+      "surface": "#E6F0FD",
+      "surfaceAlt": "#DCEAFB",
+      "border": "#C8DDF5",
+      "text": "#102A43",
+      "secondaryText": "#526D82",
+      "accent": "#205CA0",
+      "accentBright": "#1757A6",
+      "pixels": ["#E0ECFA", "#BDD7F5", "#82B5F0", "#388BFD", "#1757A6"],
+      "avatarShades": ["#102A43", "#174378", "#205CA0", "#388BFD", "#76B2F5", "#B8D6FA", "#E8F2FE"]
+    }
+  }
+}

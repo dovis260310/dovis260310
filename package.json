@@ -1,0 +1,29 @@
+{
+  "name": "dovis260310-profile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Animated pixel-art GitHub Profile SVG card generator for DOVIS (dovis260310)",
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "render:sample": "node profile/render.mjs --sample",
+    "build": "node profile/fetch.mjs && node profile/render.mjs",
+    "preview": "node profile/preview.mjs",
+    "validate": "node profile/validate.mjs",
+    "test": "node --test profile/tests/*.test.mjs"
+  },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "5.3.1",
+    "sharp": "0.35.6",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
+  },
+  "devDependencies": {
+    "fast-xml-parser": "5.12.1",
+    "yaml": "2.9.1"
+  }
+}

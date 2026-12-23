@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DOVIS (@dovis260310) — GitHub Profile README Preview</title>
+  <style>
+    :root[data-theme="dark"] {
+      --gh-canvas: #0d1117;
+      --gh-surface: #161b22;
+      --gh-border: #30363d;
+      --gh-text: #e6edf3;
+      --gh-muted: #8b949e;
+      --gh-accent: #388bfd;
+    }
+    :root[data-theme="light"] {
+      --gh-canvas: #ffffff;
+      --gh-surface: #f6f8fa;
+      --gh-border: #d0d7de;
+      --gh-text: #1f2328;
+      --gh-muted: #656d76;
+      --gh-accent: #0969da;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 0;
+      background: var(--gh-canvas);
+      color: var(--gh-text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 24px;
+      background: var(--gh-surface);
+      border-bottom: 1px solid var(--gh-border);
+    }
+    .toolbar-title {
+      font-size: 14px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .badge {
+      font-size: 11px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      border: 1px solid var(--gh-border);
+      color: var(--gh-muted);
+    }
+    .controls {
+      display: flex;
+      gap: 8px;
+    }
+    button {
+      cursor: pointer;
+      padding: 6px 12px;
+      border-radius: 6px;
+      border: 1px solid var(--gh-border);
+      background: var(--gh-canvas);
+      color: var(--gh-text);
+      font-size: 12.5px;
+      font-weight: 600;
+    }
+    button.active {
+      border-color: var(--gh-accent);
+      color: var(--gh-accent);
+    }
+    .container {
+      max-width: 1012px;
+      margin: 28px auto 64px;
+      padding: 0 20px;
+    }
+    .split-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+    }
+    .split-grid.dual {
+      max-width: 1680px;
+      grid-template-columns: 1fr 1fr;
+    }
+    .readme-box {
+      border: 1px solid var(--gh-border);
+      border-radius: 8px;
+      padding: 24px;
+      background: var(--gh-canvas);
+    }
+    .readme-box.theme-dark {
+      background: #0d1117;
+      border-color: #30363d;
+      color: #e6edf3;
+    }
+    .readme-box.theme-light {
+      background: #ffffff;
+      border-color: #d0d7de;
+      color: #1f2328;
+    }
+    .readme-header {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--gh-muted);
+      margin-bottom: 16px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--gh-border);
+      display: flex;
+      justify-content: space-between;
+    }
+    .card-row {
+      display: flex;
+      justify-content: center;
+      gap: 1.5%;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+    }
+    .card-full {
+      width: 100%;
+      display: block;
+    }
+    .card-half {
+      width: 49%;
+      display: block;
+    }
+    .card-link {
+      display: contents;
+    }
+    @media (max-width: 720px) {
+      .card-half { width: 100%; margin-bottom: 12px; }
+      .split-grid.dual { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="toolbar">
+    <div class="toolbar-title">
+      <span>dovis260310 / README.md</span>
+      <span class="badge">Local Preview</span>
+    </div>
+    <div class="controls">
+      <button id="btn-dark" class="active" type="button">Dark Mode</button>
+      <button id="btn-light" type="button">Light Mode</button>
+      <button id="btn-split" type="button">Side-by-Side (Dark + Light)</button>
+    </div>
+  </header>
+
+  <main id="preview-container" class="container">
+    <div id="grid" class="split-grid"></div>
+  </main>
+
+  <script type="module">
+    const grid = document.getElementById('grid');
+    const container = document.getElementById('preview-container');
+    const btnDark = document.getElementById('btn-dark');
+    const btnLight = document.getElementById('btn-light');
+    const btnSplit = document.getElementById('btn-split');
+
+    function buildPane(mode) {
+      const s = (name) => `/profile/cards/${name}-${mode}.svg`;
+      return `
+        <section class="readme-box theme-${mode}">
+          <div class="readme-header">
+            <span>README.md (${mode.toUpperCase()} MODE)</span>
+            <span>prefers-color-scheme: ${mode}</span>
+          </div>
+          <div class="card-row"><img class="card-full" src="${s('header')}" alt="DOVIS Header (${mode})" /></div>
+          <div class="card-row"><img class="card-full" src="${s('about')}" alt="About DOVIS (${mode})" /></div>
+          <div class="card-row"><img class="card-full" src="${s('stack')}" alt="DOVIS Tech Stack (${mode})" /></div>
+          <div class="card-row">
+            <img class="card-half" src="${s('stats')}" alt="GitHub Stats (${mode})" />
+            <img class="card-half" src="${s('languages')}" alt="Top Languages (${mode})" />
+          </div>
+          <div class="card-row"><img class="card-full" src="${s('streak')}" alt="Contribution Streak (${mode})" /></div>
+          <div class="card-row">
+            <img class="card-half" src="${s('project-datamate')}" alt="DataMate Project (${mode})" />
+            <img class="card-half" src="${s('project-mailcraft-ai')}" alt="MailCraft AI Project (${mode})" />
+          </div>
+          <div class="card-row">
+            <img class="card-half" src="${s('project-notedquiz')}" alt="NoteDQuiz Project (${mode})" />
+          </div>
+          <div class="card-row">
+            <a class="card-link" href="https://github.com/dovis260310" target="_blank" rel="noopener noreferrer">
+              <img class="card-full" src="${s('links')}" alt="GitHub Profile Link (${mode})" />
+            </a>
+          </div>
+          <div class="card-row"><img class="card-full" src="${s('footer')}" alt="Terminal Footer (${mode})" /></div>
+        </section>
+      `;
+    }
+
+    function setView(view) {
+      btnDark.classList.toggle('active', view === 'dark');
+      btnLight.classList.toggle('active', view === 'light');
+      btnSplit.classList.toggle('active', view === 'split');
+
+      if (view === 'split') {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        container.style.maxWidth = '1640px';
+        grid.classList.add('dual');
+        grid.innerHTML = buildPane('dark') + buildPane('light');
+      } else {
+        document.documentElement.setAttribute('data-theme', view);
+        container.style.maxWidth = '1012px';
+        grid.classList.remove('dual');
+        grid.innerHTML = buildPane(view);
+      }
+    }
+
+    btnDark.addEventListener('click', () => setView('dark'));
+    btnLight.addEventListener('click', () => setView('light'));
+    btnSplit.addEventListener('click', () => setView('split'));
+
+    const params = new URLSearchParams(window.location.search);
+    const initial = params.get('mode');
+    setView(initial === 'light' || initial === 'split' ? initial : 'dark');
+  </script>
+</body>
+</html>

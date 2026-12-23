@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Local fetched GitHub data & temporary outputs
+profile/data/
+*.tmp
+*.log
+
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# OS & editor metadata
+.DS_Store
+Thumbs.db
+.vscode/settings.json
