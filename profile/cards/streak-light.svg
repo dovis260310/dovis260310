@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="308" viewBox="0 0 1280 308" role="img" aria-labelledby="card-title card-desc">
   <title id="card-title">DOVIS Contribution Calendar &amp; Streak</title>
-  <desc id="card-desc">Total contributions: 32, current streak: 1 days, longest streak: 3 days.</desc>
+  <desc id="card-desc">Total contributions: 32, current streak: 0 days, longest streak: 3 days.</desc>
   <style>@font-face {
   font-family: 'JetBrains Mono';
   font-style: normal;
@@ -92,8 +92,8 @@ svg {
         <rect x="0" y="0" width="394" height="76" rx="10" fill="#E6F0FD" stroke="#C8DDF5" stroke-width="1"/>
         <rect x="16" y="16" width="5" height="44" rx="2.5" fill="#388BFD"/>
         <text x="32" y="28" font-size="11" font-weight="700" fill="#526D82">CURRENT STREAK</text>
-        <text x="32" y="51" font-size="20" font-weight="700" fill="#102A43">1 days</text>
-        <text x="378" y="50" text-anchor="end" font-size="11" fill="#526D82">2026-12-23 -&gt; 2026-12-23</text>
+        <text x="32" y="51" font-size="20" font-weight="700" fill="#102A43">0 days</text>
+        <text x="378" y="50" text-anchor="end" font-size="11" fill="#526D82">No active streak</text>
       </g>
 
       <g transform="translate(856, 54)">
@@ -473,5 +473,6 @@ svg {
   <rect x="1188.0" y="194.0" width="14.5" height="13" rx="3" fill="#E0ECFA"/>
   <rect x="1188.0" y="210.0" width="14.5" height="13" rx="3" fill="#82B5F0"/>
   <rect x="1188.0" y="226.0" width="14.5" height="13" rx="3" fill="#E0ECFA"/>
+  <rect x="1188.0" y="242.0" width="14.5" height="13" rx="3" fill="#E0ECFA"/>
 
 </svg>
