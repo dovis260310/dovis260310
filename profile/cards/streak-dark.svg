@@ -474,5 +474,6 @@ svg {
   <rect x="1188.0" y="210.0" width="14.5" height="13" rx="3" fill="#205CA0"/>
   <rect x="1188.0" y="226.0" width="14.5" height="13" rx="3" fill="#161B22"/>
   <rect x="1188.0" y="242.0" width="14.5" height="13" rx="3" fill="#161B22"/>
+  <rect x="1188.0" y="258.0" width="14.5" height="13" rx="3" fill="#161B22"/>
 
 </svg>
